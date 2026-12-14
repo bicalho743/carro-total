@@ -40,4 +40,4 @@ npx expo run:android
 2. Abrir `android/` no Android Studio
 3. Usar keystore Coruja Labs (`coruja_labs.jks`)
 4. Build > Generate Signed Bundle > Android App Bundle
-5. Upload no Play Console: `corujalabs_dev@gmail.com`
+5. Upload no Play Console: `candeiatec.app@gmail.com`
